@@ -1,0 +1,27 @@
+{
+  "version": 8,
+  "sources": {
+    "sea-surface-temperature": {
+      "type": "raster",
+      "url": "pmtiles:///sea-surface-temperature-map/data/sea-surface-temperature.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 8,
+      "attribution": "<a href=\"https://polar.ncep.noaa.gov/global/\" target=\"_blank\">NOAA Global RTOFS</a>"
+    }
+  },
+  "glyphs": "font/{fontstack}/{range}.pbf",
+  "layers": [
+    {
+      "id": "background",
+      "type": "background",
+      "paint": {
+        "background-color": "rgb(245, 243, 243)"
+      }
+    },
+    {
+      "id": "sea-surface-temperature",
+      "type": "raster",
+      "source": "sea-surface-temperature"
+    }
+  ]
+}
